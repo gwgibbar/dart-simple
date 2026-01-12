@@ -1,0 +1,19 @@
+body {
+  background: #222;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 30px;
+}
+
+button {
+  font-size: 18px;
+  padding: 10px 20px;
+  margin: 10px;
+}
+
+input {
+  font-size: 18px;
+  padding: 5px;
+  width: 140px;
+}
